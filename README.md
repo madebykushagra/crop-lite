@@ -2,6 +2,10 @@
 
 Cut out just the part of a window you care about. A small tray version of PowerToys Crop And Lock.
 
+## Download
+
+[Get the latest version](https://github.com/madebykushagra/crop-lite/releases/latest). Windows may warn that the app is unrecognised because it isn't code-signed: choose **More info**, then **Run anyway**.
+
 ## Shortcuts
 
 | Press | What happens |
