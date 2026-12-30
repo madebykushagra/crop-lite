@@ -16,7 +16,7 @@ Cut out just the part of a window you care about. A small tray version of PowerT
 
 Closing a cropped window also brings the original back. Right-click the tray icon and pick **Settings** to change the shortcuts.
 
-## Building it yourself
+## For developers
 
 Run `build.sh` with MinGW-w64 installed (it cross-compiles for Windows).
 
